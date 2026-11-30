@@ -3,7 +3,7 @@
 meta:
   region: asia-south1          # Mumbai
   currency: USD
-  snapshot_date: 2026-11-25
+  snapshot_date: 2026-11-30
   verified: true
 
 compute:
